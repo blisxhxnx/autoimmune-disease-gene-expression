@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gene Expression Disease Classifier</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧬 Gene Expression Disease Classifier</h1>
+            <p class="subtitle">Machine Learning-Based Autoimmune Disease Classification</p>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-button active" onclick="showTab('classifier', this)">Disease Classifier</button>
+            <button class="tab-button" onclick="showTab('markers', this)">Genetic Markers</button>
+            <button class="tab-button" onclick="showTab('about', this)">About</button>
+        </nav>
+
+        <!-- Classifier Tab -->
+        <div id="classifier" class="tab-content active">
+            <div class="card">
+                <h2>Disease Classifier</h2>
+                <p>Classify autoimmune diseases using gene expression data. You can either upload a CSV file or enter values manually.</p>
+                
+                <!-- Tabs for upload vs manual input -->
+                <div class="input-tabs">
+                    <button class="input-tab active" onclick="showInputMethod('upload')">Upload CSV</button>
+                    <button class="input-tab" onclick="showInputMethod('manual')">Manual Input</button>
+                </div>
+
+                <!-- Upload Section -->
+                <div id="uploadSection" class="input-section">
+                    <div class="upload-area" id="uploadArea">
+                        <input type="file" id="fileInput" accept=".csv" style="display: none;" onchange="handleFileUpload(event)">
+                        <div class="upload-box" onclick="document.getElementById('fileInput').click()">
+                            <p>📁 Click to upload or drag and drop</p>
+                            <p class="upload-hint">CSV file with gene expression data</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manual Input Section -->
+                <div id="manualSection" class="input-section" style="display: none;">
+                    <div class="manual-input-area">
+                        <p><strong>Enter gene expression values for key genes:</strong></p>
+                        <p class="hint-text">You can enter values for a few key genes, or use the "Load Sample Values" button to fill with example data.</p>
+                        <div id="geneInputs" class="gene-inputs">
+                            <!-- Gene inputs will be generated here -->
+                        </div>
+                        <div class="manual-input-actions">
+                            <button class="btn btn-secondary" onclick="loadSampleValues()">Load Sample Values</button>
+                            <button class="btn btn-primary" onclick="classifyManualInput()">Classify</button>
+                            <button class="btn btn-secondary" onclick="clearManualInput()">Clear All</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="results" class="results" style="display: none;">
+                    <h3>Classification Results</h3>
+                    <div id="predictionResult"></div>
+                    <div id="probabilityChart"></div>
+                </div>
+
+                <div class="demo-section">
+                    <h3>Quick Demo</h3>
+                    <p>Click the button below to test with sample data:</p>
+                    <button class="btn btn-primary" onclick="runDemo()">Run Demo Classification</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Genetic Markers Tab -->
+        <div id="markers" class="tab-content">
+            <div class="card">
+                <h2>Genetic Markers Information</h2>
+                <p>Explore the genetic markers used in the classification model:</p>
+                
+                <div class="search-box">
+                    <input type="text" id="markerSearch" placeholder="Search for a genetic marker..." onkeyup="filterMarkers()">
+                </div>
+
+                <div id="markersList" class="markers-list">
+                    <!-- Markers will be loaded here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- About Tab -->
+        <div id="about" class="tab-content">
+            <div class="card">
+                <h2>About This Project</h2>
+                
+                <section>
+                    <h3>Project Overview</h3>
+                    <p>This machine learning-based system classifies autoimmune diseases using gene expression data. The model uses Principal Component Analysis (PCA) for dimensionality reduction and XGBoost for classification.</p>
+                </section>
+
+                <section>
+                    <h3>Dataset Information</h3>
+                    <ul>
+                        <li><strong>Source:</strong> Gene Expression Omnibus (GEO) datasets</li>
+                        <li><strong>Conditions:</strong> Healthy, SLE (Systemic Lupus Erythematosus), RA (Rheumatoid Arthritis), T1D (Type 1 Diabetes), SSc (Systemic Sclerosis)</li>
+                        <li><strong>Cell Types:</strong> B cells, T cells, Monocytes, Granulocytes, NK cells, and more</li>
+                        <li><strong>Tissue:</strong> Peripheral blood, Whole blood</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3>Methodology</h3>
+                    <ol>
+                        <li><strong>Data Preprocessing:</strong> Log transformation, missing value imputation, variance filtering</li>
+                        <li><strong>Dimensionality Reduction:</strong> PCA to reduce features while retaining 95% variance</li>
+                        <li><strong>Classification:</strong> XGBoost gradient boosting classifier</li>
+                        <li><strong>Evaluation:</strong> Cross-validation and test set evaluation</li>
+                    </ol>
+                </section>
+
+                <section>
+                    <h3>Model Performance</h3>
+                    <p>The model achieves high accuracy in classifying autoimmune diseases based on gene expression patterns. The accuracy may vary based on the number of datasets used and hyperparameter tuning.</p>
+                </section>
+
+                <section>
+                    <h3>Technologies Used</h3>
+                    <ul>
+                        <li>Python (pandas, numpy, scikit-learn)</li>
+                        <li>XGBoost for gradient boosting</li>
+                        <li>PCA for dimensionality reduction</li>
+                        <li>HTML, CSS, JavaScript for web interface</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Gene Expression Disease Classifier - Academic Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

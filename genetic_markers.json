@@ -1,0 +1,947 @@
+[
+  {
+    "id": "AAK1",
+    "name": "AAK1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 1
+  },
+  {
+    "id": "AAMP",
+    "name": "AAMP Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 2
+  },
+  {
+    "id": "AAR2",
+    "name": "AAR2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 3
+  },
+  {
+    "id": "AARS",
+    "name": "AARS Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 4
+  },
+  {
+    "id": "AASDHPPT",
+    "name": "AASDHPPT Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 5
+  },
+  {
+    "id": "AATF",
+    "name": "AATF Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 6
+  },
+  {
+    "id": "ABCA7",
+    "name": "ABCA7 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 7
+  },
+  {
+    "id": "ABCB7",
+    "name": "ABCB7 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 8
+  },
+  {
+    "id": "ABCC10",
+    "name": "ABCC10 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 9
+  },
+  {
+    "id": "ABCC5",
+    "name": "ABCC5 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 10
+  },
+  {
+    "id": "ABCD3",
+    "name": "ABCD3 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 11
+  },
+  {
+    "id": "ABCF1",
+    "name": "ABCF1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 12
+  },
+  {
+    "id": "ABCG1",
+    "name": "ABCG1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 13
+  },
+  {
+    "id": "ABHD10",
+    "name": "ABHD10 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 14
+  },
+  {
+    "id": "ABHD17A",
+    "name": "ABHD17A Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 15
+  },
+  {
+    "id": "ABHD2",
+    "name": "ABHD2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 16
+  },
+  {
+    "id": "ABHD3",
+    "name": "ABHD3 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 17
+  },
+  {
+    "id": "ABI1",
+    "name": "ABI1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 18
+  },
+  {
+    "id": "ABLIM1",
+    "name": "ABLIM1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 19
+  },
+  {
+    "id": "ABR",
+    "name": "ABR Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 20
+  },
+  {
+    "id": "ABRAXAS2",
+    "name": "ABRAXAS2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 21
+  },
+  {
+    "id": "ABT1",
+    "name": "ABT1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 22
+  },
+  {
+    "id": "ACAA1",
+    "name": "ACAA1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 23
+  },
+  {
+    "id": "ACAA2",
+    "name": "ACAA2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 24
+  },
+  {
+    "id": "ACACB",
+    "name": "ACACB Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 25
+  },
+  {
+    "id": "ACADM",
+    "name": "ACADM Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 26
+  },
+  {
+    "id": "ACADVL",
+    "name": "ACADVL Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 27
+  },
+  {
+    "id": "ACAP1",
+    "name": "ACAP1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 28
+  },
+  {
+    "id": "ACAP2",
+    "name": "ACAP2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 29
+  },
+  {
+    "id": "ACAT1",
+    "name": "ACAT1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 30
+  },
+  {
+    "id": "ACBD3",
+    "name": "ACBD3 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 31
+  },
+  {
+    "id": "ACD",
+    "name": "ACD Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 32
+  },
+  {
+    "id": "ACIN1",
+    "name": "ACIN1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 33
+  },
+  {
+    "id": "ACLY",
+    "name": "ACLY Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 34
+  },
+  {
+    "id": "ACO2",
+    "name": "ACO2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 35
+  },
+  {
+    "id": "ACOT9",
+    "name": "ACOT9 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 36
+  },
+  {
+    "id": "ACOX1",
+    "name": "ACOX1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 37
+  },
+  {
+    "id": "ACP1",
+    "name": "ACP1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 38
+  },
+  {
+    "id": "ACSL1",
+    "name": "ACSL1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 39
+  },
+  {
+    "id": "ACSL3",
+    "name": "ACSL3 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 40
+  },
+  {
+    "id": "ACSL4",
+    "name": "ACSL4 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 41
+  },
+  {
+    "id": "ACSL5",
+    "name": "ACSL5 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 42
+  },
+  {
+    "id": "ACTB",
+    "name": "ACTB Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 43
+  },
+  {
+    "id": "ACTG1",
+    "name": "ACTG1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 44
+  },
+  {
+    "id": "ACTN1",
+    "name": "ACTN1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 45
+  },
+  {
+    "id": "ACTN4",
+    "name": "ACTN4 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 46
+  },
+  {
+    "id": "ACTR10",
+    "name": "ACTR10 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 47
+  },
+  {
+    "id": "ACTR1A",
+    "name": "ACTR1A Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 48
+  },
+  {
+    "id": "ACTR1B",
+    "name": "ACTR1B Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 49
+  },
+  {
+    "id": "ACTR2",
+    "name": "ACTR2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 50
+  },
+  {
+    "id": "ACTR3",
+    "name": "ACTR3 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 51
+  },
+  {
+    "id": "ACVR1B",
+    "name": "ACVR1B Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 52
+  },
+  {
+    "id": "ADA2",
+    "name": "ADA2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 53
+  },
+  {
+    "id": "ADAM10",
+    "name": "ADAM10 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 54
+  },
+  {
+    "id": "ADAM17",
+    "name": "ADAM17 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 55
+  },
+  {
+    "id": "ADAM19",
+    "name": "ADAM19 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 56
+  },
+  {
+    "id": "ADAM8",
+    "name": "ADAM8 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 57
+  },
+  {
+    "id": "ADAR",
+    "name": "ADAR Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 58
+  },
+  {
+    "id": "ADARB1",
+    "name": "ADARB1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 59
+  },
+  {
+    "id": "ADAT1",
+    "name": "ADAT1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 60
+  },
+  {
+    "id": "ADCY7",
+    "name": "ADCY7 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 61
+  },
+  {
+    "id": "ADD1",
+    "name": "ADD1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 62
+  },
+  {
+    "id": "ADD3",
+    "name": "ADD3 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 63
+  },
+  {
+    "id": "ADGRE5",
+    "name": "ADGRE5 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 64
+  },
+  {
+    "id": "ADH5",
+    "name": "ADH5 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 65
+  },
+  {
+    "id": "ADI1",
+    "name": "ADI1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 66
+  },
+  {
+    "id": "ADIPOR1",
+    "name": "ADIPOR1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 67
+  },
+  {
+    "id": "ADIPOR2",
+    "name": "ADIPOR2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 68
+  },
+  {
+    "id": "ADK",
+    "name": "ADK Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 69
+  },
+  {
+    "id": "ADNP",
+    "name": "ADNP Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 70
+  },
+  {
+    "id": "ADNP2",
+    "name": "ADNP2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 71
+  },
+  {
+    "id": "ADO",
+    "name": "ADO Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 72
+  },
+  {
+    "id": "ADORA2A",
+    "name": "ADORA2A Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 73
+  },
+  {
+    "id": "ADPGK",
+    "name": "ADPGK Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 74
+  },
+  {
+    "id": "ADPRM",
+    "name": "ADPRM Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 75
+  },
+  {
+    "id": "ADRM1",
+    "name": "ADRM1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 76
+  },
+  {
+    "id": "ADSL",
+    "name": "ADSL Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 77
+  },
+  {
+    "id": "ADSS",
+    "name": "ADSS Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 78
+  },
+  {
+    "id": "AFF1",
+    "name": "AFF1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 79
+  },
+  {
+    "id": "AFF4",
+    "name": "AFF4 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 80
+  },
+  {
+    "id": "AFG3L2",
+    "name": "AFG3L2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 81
+  },
+  {
+    "id": "AFTPH",
+    "name": "AFTPH Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 82
+  },
+  {
+    "id": "AGA",
+    "name": "AGA Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 83
+  },
+  {
+    "id": "AGAP4",
+    "name": "AGAP4 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 84
+  },
+  {
+    "id": "AGAP6",
+    "name": "AGAP6 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 85
+  },
+  {
+    "id": "AGFG1",
+    "name": "AGFG1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 86
+  },
+  {
+    "id": "AGGF1",
+    "name": "AGGF1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 87
+  },
+  {
+    "id": "AGK",
+    "name": "AGK Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 88
+  },
+  {
+    "id": "AGO1",
+    "name": "AGO1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 89
+  },
+  {
+    "id": "AGO2",
+    "name": "AGO2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 90
+  },
+  {
+    "id": "AGO3",
+    "name": "AGO3 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 91
+  },
+  {
+    "id": "AGO4",
+    "name": "AGO4 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 92
+  },
+  {
+    "id": "AGPAT1",
+    "name": "AGPAT1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 93
+  },
+  {
+    "id": "AGPAT2",
+    "name": "AGPAT2 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 94
+  },
+  {
+    "id": "AGPAT3",
+    "name": "AGPAT3 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 95
+  },
+  {
+    "id": "AGTPBP1",
+    "name": "AGTPBP1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 96
+  },
+  {
+    "id": "AHCTF1",
+    "name": "AHCTF1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 97
+  },
+  {
+    "id": "AHCY",
+    "name": "AHCY Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 98
+  },
+  {
+    "id": "AHCYL1",
+    "name": "AHCYL1 Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 99
+  },
+  {
+    "id": "AHNAK",
+    "name": "AHNAK Gene",
+    "function": "Gene expression marker used in autoimmune disease classification",
+    "disease_association": "Expression levels may differ between healthy and disease states",
+    "role": "May play a role in disease pathogenesis or immune system regulation",
+    "category": "Other",
+    "importance_rank": 100
+  },
+  {
+    "id": "IRF5",
+    "name": "Interferon Regulatory Factor 5",
+    "function": "Transcription factor",
+    "disease_association": "Strong genetic association with SLE",
+    "role": "Regulates type I interferon production",
+    "category": "Immune System",
+    "importance_rank": 1752
+  },
+  {
+    "id": "LDLR",
+    "name": "Low Density Lipoprotein Receptor",
+    "function": "Cholesterol receptor",
+    "disease_association": "Cardiovascular disease and lipid metabolism",
+    "role": "Cholesterol uptake",
+    "category": "Cardiovascular",
+    "importance_rank": 1911
+  },
+  {
+    "id": "PTPN22",
+    "name": "Protein Tyrosine Phosphatase Non-Receptor Type 22",
+    "function": "Immune cell signaling",
+    "disease_association": "Risk gene for multiple autoimmune diseases",
+    "role": "T-cell receptor signaling",
+    "category": "Immune System",
+    "importance_rank": 2913
+  },
+  {
+    "id": "STAT1",
+    "name": "Signal Transducer and Activator of Transcription 1",
+    "function": "Transcription factor",
+    "disease_association": "Activated in SLE and other interferon-related diseases",
+    "role": "Interferon signaling pathway",
+    "category": "Immune System",
+    "importance_rank": 3659
+  },
+  {
+    "id": "TIMP1",
+    "name": "TIMP Metallopeptidase Inhibitor 1",
+    "function": "MMP inhibitor",
+    "disease_association": "Cardiovascular disease and fibrosis",
+    "role": "Tissue remodeling regulation",
+    "category": "Cardiovascular",
+    "importance_rank": 3841
+  }
+]
