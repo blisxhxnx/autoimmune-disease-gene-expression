@@ -1,5 +1,22 @@
 # Gene Expression Disease Classification Project
 
+## 🚀 Live demo (GitHub Pages)
+
+The browser front-end (`index.html` + `script.js`) is a **self-contained static demo**: upload a
+file or enter gene-expression values and get a classification, computed client-side.
+
+**Deploy (two options):**
+- **Automated (recommended):** repo **Settings → Pages → Source: "GitHub Actions"**. The included
+  workflow (`.github/workflows/deploy-pages.yml`) publishes on every push to `main`.
+- **Manual:** **Settings → Pages → Source: "Deploy from a branch" → `main` / root**.
+
+Live URL: `https://blisxhxnx.github.io/autoimmune-disease-gene-expression/`
+
+> **Note on the demo:** the live, in-browser classification is a lightweight demo. The *real*
+> trained model (`models/xgboost_model.pkl`, with PCA + scaler) runs via the offline Python
+> pipeline (`python run_all.py`). To serve the real model live, wrap it in a small Flask/FastAPI
+> API and host it on Render or Hugging Face Spaces (GitHub Pages cannot run Python).
+
 ## 📋 Project Overview
 
 This project implements a machine learning pipeline for classifying autoimmune diseases based on gene expression data. The system uses Principal Component Analysis (PCA) for dimensionality reduction and XGBoost for classification, achieving high accuracy in disease prediction.
